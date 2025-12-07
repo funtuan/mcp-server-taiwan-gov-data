@@ -1,0 +1,31 @@
+{
+	"name": "tw-gov-data-mcp",
+	"version": "1.0.0",
+	"description": "Remote MCP server for searching Taiwan government open data using AutoRAG",
+	"main": "src/index.ts",
+	"scripts": {
+		"dev": "wrangler dev --remote",
+		"deploy": "wrangler deploy",
+		"test": "wrangler dev --test-scheduled"
+	},
+	"keywords": [
+		"mcp",
+		"taiwan",
+		"open-data",
+		"cloudflare",
+		"workers",
+		"autorag"
+	],
+	"author": "",
+	"license": "MIT",
+	"devDependencies": {
+		"@cloudflare/workers-types": "^4.20250105.0",
+		"csv-parser": "^3.2.0",
+		"wrangler": "^4.51.0"
+	},
+	"dependencies": {
+		"@modelcontextprotocol/sdk": "^1.0.4",
+		"agents": "^0.2.30",
+		"zod": "^3.24.1"
+	}
+}
